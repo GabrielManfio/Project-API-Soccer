@@ -128,6 +128,3 @@ Este projeto foi desenvolvido com foco em aprendizado prático de desenvolviment
 ## 👨‍💻 Autor
 
 Gabriel Manfio
-
-- GitHub: https://github.com/GabrielManfio
-- LinkedIn: https://www.linkedin.com/in/gabrielmanfio/
