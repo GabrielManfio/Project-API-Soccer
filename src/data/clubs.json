@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Al-Hilal"
+  },
+  {
+    "id": 2,
+    "name": "Al-Nassr"
+  },
+  {
+    "id": 3,
+    "name": "Inter Miami"
+  },
+  {
+    "id": 4,
+    "name": "Real Madrid"
+  },
+  {
+    "id": 5,
+    "name": "Manchester City"
+  },
+  {
+    "id": 6,
+   "name": "Liverpool"
+  },
+  {
+    "id": 7,
+    "name": "Bayern Munich"
+  },
+  {
+    "id": 8,
+   "name": "Barcelona"
+  },
+  {
+    "id": 9,
+    "name": "Arsenal"
+  }
+]
